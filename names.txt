@@ -1,0 +1,3 @@
+# How this port shows on the Flip's Ports list.
+# upstream launcher | name on the Flip | box art taken from the port
+Perfect Dark.sh | Perfect Dark | perfectdark/cover.png
